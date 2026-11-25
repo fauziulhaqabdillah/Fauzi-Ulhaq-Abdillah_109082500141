@@ -602,7 +602,8 @@ int main() {
 ### Output Unguided 1 :
 
 
-<img width="1920" height="1080" alt="no1" src="https://github.com/user-attachments/assets/e77973f7-3548-46b1-8cda-a35469410c16" />
+<img width="1920" height="1080" alt="Screenshot (362)" src="https://github.com/user-attachments/assets/0e5f5f3d-cef7-49b7-99a9-cbc6672e9b99" />
+
 
 
 
@@ -743,7 +744,8 @@ int main() {
 
 ### Output Unguided 2 :
 
-<img width="1920" height="1080" alt="no2" src="https://github.com/user-attachments/assets/ea2b4f4b-5f69-4875-a6ea-d4077f4e6f50" />
+<img width="1920" height="1080" alt="Screenshot (363)" src="https://github.com/user-attachments/assets/5c599757-51c1-4248-b893-d89c4b3dd91c" />
+
 
 
 
@@ -877,7 +879,8 @@ int main() {
 
 ### Output Unguided 3 :
 
-<img width="1920" height="1080" alt="no3" src="https://github.com/user-attachments/assets/6ff2accc-db92-4856-8cc1-623365f5760b" />
+<img width="1920" height="1080" alt="Screenshot (364)" src="https://github.com/user-attachments/assets/6bac4225-ca0e-4118-a773-cdd526e68414" />
+
 
 
 
