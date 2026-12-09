@@ -20,7 +20,7 @@ int pangkat_2(int x);
 
 
 penjelasan singkat guided 1 :
-File header yang mendeklarasikan fungsi rekursif pangkat_2 untuk menghitung nilai pangkat dua secara rekursif.
+Berkas header yang berisi deklarasi (prototype) fungsi pangkat_2, yaitu fungsi yang menghitung bilangan 2 pangkat x dengan cara rekursif.
 
 
 ### 2.rekursif.cpp
@@ -39,7 +39,7 @@ int pangkat_2(int x) {
 
 
 penjelasan singkat guided 2 :
-File implementasi fungsi rekursif pangkat_2 dengan kondisi berhenti (base case) ketika nilai x == 0 mengembalikan nilai 1.
+Berkas implementasi dari fungsi rekursif pangkat_2. Pemanggilan diri berhenti (base case) saat x bernilai 0, dan pada saat itu fungsi mengembalikan angka 1.
 
 ### 3.main.cpp
 #include <iostream>
@@ -63,7 +63,7 @@ int main() {
 }
 
 penjelasan singkat guided 3 :
-Program utama yang menerima input bilangan bulat dari pengguna, memvalidasi agar nilai tidak negatif, dan menampilkan hasil perpangkatan dua secara rekursif.
+Program utama yang meminta pengguna memasukkan sebuah bilangan bulat, memeriksa bahwa nilainya tidak negatif, lalu menampilkan hasil 2 pangkat x yang dihitung secara rekursif.
 
 
 
@@ -108,7 +108,7 @@ int height(BinTree tree);
 
 
 penjelasan singkat guided 1 :
-File header yang mendefinisikan struktur node BST (angka, left, right) beserta deklarasi fungsi/prosedur lengkap seperti alokasi, insert, search, traversal (pre-order, in-order, post-order), hingga perhitungan ukuran dan tinggi tree.
+Berkas header yang memuat definisi struktur node BST (berisi angka, left, dan right) serta deklarasi berbagai fungsi dan prosedur, mulai dari alokasi, insert, search, traversal (pre-order, in-order, post-order), sampai penghitungan jumlah node dan tinggi tree.
 
 
 ### 2. bst.cpp
@@ -415,7 +415,7 @@ int height(BinTree tree)
 
 
 penjelasan singkat guided 2 :
-File implementasi dari seluruh fungsi dan prosedur manajemen BST, termasuk logika penambahan node sesuai aturan search tree, pencarian data lengkap dengan info parent dan sibling, serta penghapusan node.
+Berkas implementasi yang berisi isi dari semua fungsi dan prosedur pengelolaan BST, meliputi penyisipan node yang mengikuti aturan search tree, pencarian data yang sekaligus menampilkan parent dan sibling, serta penghapusan node.
 
 ### 3. main.cpp
 #include <iostream>
@@ -599,7 +599,7 @@ int main()
 }
 
 penjelasan singkat guided 3 :
-Program utama berbasis menu interaktif menggunakan do-while dan switch-case untuk menguji berbagai operasi pada BST secara dinamis.
+Program utama berupa menu interaktif yang dibangun dengan do-while dan switch-case, digunakan untuk mencoba berbagai operasi pada BST secara langsung selama program berjalan.
 
 
 ## Unguided 
@@ -705,7 +705,7 @@ int main() {
 
 
 penjelasan unguided 1 :
-Program mengimplementasikan struktur dasar ADT Binary Search Tree menggunakan linked list, melakukan penyisipan sejumlah data, lalu menampilkannya secara terurut menggunakan metode In-Order.
+Program ini membangun dasar ADT Binary Search Tree dengan linked list, memasukkan beberapa data ke dalam tree, kemudian mencetak isinya secara berurutan melalui traversal In-Order.
 
 
 
@@ -848,8 +848,7 @@ int main() {
 
 
 penjelasan unguided 2 :
-Menambahkan fungsi tambahan untuk menghitung jumlah node (hitungJumlahNode), akumulasi total nilai seluruh info pada node (hitungTotal), serta kedalaman maksimal tree (hitungKedalaman) secara rekursif.
-
+Pada bagian ini ditambahkan tiga fungsi rekursif: hitungJumlahNode untuk mencacah banyaknya node, hitungTotal untuk menjumlahkan seluruh nilai info yang ada di node, dan hitungKedalaman untuk mencari kedalaman maksimum tree.
 
 ### 3.Print tree secara pre-order dan post-order.
 
@@ -1015,11 +1014,11 @@ int main() {
 
 
 penjelasan unguided 3 :
-Menambahkan prosedur traversal Pre-Order (Root - Kiri - Kanan) dan Post-Order (Kiri - Kanan - Root) untuk menampilkan urutan kunjungan node yang berbeda dari struktur BST yang sama.
+Pada bagian ini ditambahkan dua prosedur traversal, yaitu Pre-Order (Root - Kiri - Kanan) dan Post-Order (Kiri - Kanan - Root), sehingga tree yang sama dapat dicetak dengan dua urutan kunjungan node yang berbeda.
 
 
 
 
 
 ## Kesimpulan
-Praktikum Modul 9 dan 10 memberikan pemahaman mengenai konsep fungsi rekursif serta implementasi struktur data berupa Binary Search Tree (BST). Rekursif mempermudah penyelesaian masalah berulang yang kompleks, sementara BST dengan linked list memungkinkan pengelolaan data terurut secara efisien melalui operasi dasar seperti alokasi, penambahan node, pencarian, berbagai jenis metode traversal (In-Order, Pre-Order, Post-Order), hingga perhitungan ukuran dan kedalaman pohon.
+Praktikum Modul 9 dan 10 membuka wawasan tentang konsep fungsi rekursif dan penerapan struktur data Binary Search Tree (BST). Rekursif membantu menyelesaikan persoalan berulang yang rumit dengan cara yang lebih sederhana, sedangkan BST berbasis linked list dapat mengelola data secara terurut dan efisien lewat operasi-operasi dasar, seperti alokasi, penyisipan node, pencarian, tiga jenis traversal (In-Order, Pre-Order, Post-Order), serta penghitungan jumlah node dan kedalaman tree.
